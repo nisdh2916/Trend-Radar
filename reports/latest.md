@@ -1,105 +1,105 @@
-# GitHub Trend Radar - 2026-11-30
+# GitHub Trend Radar - 2026-12-07
 
 빠르게 성장 중인 개발 도구, AI agent/MCP, 인프라, 보안, 자동화 관련 repository 후보입니다.
 
 ## Top Repositories
 
-### 1. [obra/superpowers](https://github.com/obra/superpowers)
+### 1. [Niko1221/Strata](https://github.com/Niko1221/Strata)
 
-- Score: 7212.2
-- Stars: 330,117 (793.6/day since creation)
-- Forks: 29,413
-- Language: Shell
-- Created: 2025-10-09
-- Last push: 2026-11-28
-- Signal: `github-trending`
-- Topics: ai, brainstorming, coding, obra, sdlc, skills
-- Summary: An agentic skills framework & software development methodology that works.
-- Why it matters: AI agent 구조, tool orchestration, LLM 통합 패턴을 관찰하기 좋습니다.
-
-### 2. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
-
-- Score: 7198.4
-- Stars: 77,709 (250.7/day since creation)
-- Forks: 6,971
-- Language: Python
-- Created: 2026-01-23
-- Last push: 2026-11-30
-- Signal: `github-trending`
-- Topics: agent-skills, artificial-intelligence, automation, bot, command-line, data-science
-- Summary: AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary
-- Why it matters: AI agent 구조, tool orchestration, LLM 통합 패턴을 관찰하기 좋습니다.
-
-### 3. [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)
-
-- Score: 7195.9
-- Stars: 75,702 (333.5/day since creation)
-- Forks: 5,207
-- Language: HTML
-- Created: 2026-04-16
-- Last push: 2026-11-26
-- Signal: `github-trending`
-- Topics: agent-skills, claude-code, codex, data-visualization, diagrams, drawio
-- Summary: Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
-- Why it matters: AI agent 구조, tool orchestration, LLM 통합 패턴을 관찰하기 좋습니다.
-
-### 4. [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)
-
-- Score: 7192.8
-- Stars: 68,402 (257.2/day since creation)
-- Forks: 6,356
-- Language: Python
-- Created: 2026-03-08
-- Last push: 2026-11-20
+- Score: 7193.5
+- Stars: 54,803 (750.7/day since creation)
+- Forks: 6,324
+- Language: C++
+- Created: 2026-09-24
+- Last push: 2026-12-05
 - Signal: `github-trending`
 - Topics: no topics
-- Summary: "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
+- Summary: Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
 - Why it matters: AI agent 구조, tool orchestration, LLM 통합 패턴을 관찰하기 좋습니다.
 
-### 5. [affaan-m/ECC](https://github.com/affaan-m/ECC)
+### 2. [affaan-m/ECC](https://github.com/affaan-m/ECC)
 
 - Score: 7145.3
-- Stars: 313,160 (991.0/day since creation)
-- Forks: 45,980
+- Stars: 317,863 (984.1/day since creation)
+- Forks: 46,540
 - Language: JavaScript
 - Created: 2026-01-18
-- Last push: 2026-11-30
+- Last push: 2026-12-07
 - Signal: `devtools`
 - Topics: ai-agents, anthropic, claude, claude-code, developer-tools, llm
 - Summary: The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 - Why it matters: MCP 생태계와 agent-tool 연결 방식을 읽어볼 수 있습니다.
 
-### 6. [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)
+### 3. [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)
 
-- Score: 7144.2
-- Stars: 288,953 (2675.5/day since creation)
-- Forks: 36,145
+- Score: 7144.4
+- Stars: 291,700 (2536.5/day since creation)
+- Forks: 36,638
 - Language: TypeScript
 - Created: 2026-08-13
-- Last push: 2026-11-28
+- Last push: 2026-12-05
 - Signal: `ai-agents`
 - Topics: ai-agents, cordis, dsh, dsh-plugin
 - Summary: DeepSeek Harness: Everything is a Plugin.
 - Why it matters: AI agent 구조, tool orchestration, LLM 통합 패턴을 관찰하기 좋습니다.
 
-### 7. [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)
+### 4. [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)
 
-- Score: 7134.1
-- Stars: 155,107 (646.3/day since creation)
-- Forks: 14,940
+- Score: 7134.7
+- Stars: 157,930 (639.4/day since creation)
+- Forks: 15,194
 - Language: Python
 - Created: 2026-04-03
-- Last push: 2026-11-28
+- Last push: 2026-12-06
 - Signal: `devtools`
 - Topics: ai-agents, antigravity, ast, claude-code, code-analysis, code-search
 - Summary: Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.
 - Why it matters: MCP 생태계와 agent-tool 연결 방식을 읽어볼 수 있습니다.
 
+### 5. [stablyai/orca](https://github.com/stablyai/orca)
+
+- Score: 7133.2
+- Stars: 161,283 (608.6/day since creation)
+- Forks: 10,383
+- Language: TypeScript
+- Created: 2026-03-17
+- Last push: 2026-12-07
+- Signal: `automation`
+- Topics: agent-ide, ai-agents, automation, bot, claude-code, codex
+- Summary: Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
+- Why it matters: AI agent 구조, tool orchestration, LLM 통합 패턴을 관찰하기 좋습니다.
+
+### 6. [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)
+
+- Score: 7131.7
+- Stars: 117,715 (411.6/day since creation)
+- Forks: 10,655
+- Language: Python
+- Created: 2026-02-24
+- Last push: 2026-12-04
+- Signal: `automation`
+- Topics: agent-infrastructure, ai-agent, ai-search, automation, bilibili, claude-code
+- Summary: Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
+- Why it matters: MCP 생태계와 agent-tool 연결 방식을 읽어볼 수 있습니다.
+
+### 7. [storytold/photocraft](https://github.com/storytold/photocraft)
+
+- Score: 7130.7
+- Stars: 83,405 (1244.9/day since creation)
+- Forks: 14,595
+- Language: Rust
+- Created: 2026-09-30
+- Last push: 2026-12-07
+- Signal: `new-high-signal`
+- Topics: art, image-editing, image-editing-software, image-editor, images, photo-editing
+- Summary: PhotoCraft: An open-source photo editor written from scratch in pure Rust
+- Why it matters: 최근 성장 속도와 활동성이 높아 구현 방식과 제품 포지셔닝을 확인할 가치가 있습니다.
+
 ### 8. [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
 
-- Score: 7132.9
-- Stars: 201,675 (1179.4/day since creation)
-- Forks: 11,501
+- Score: 7130.7
+- Stars: 206,128 (1158.0/day since creation)
+- Forks: 11,898
 - Language: JavaScript
 - Created: 2026-06-12
 - Last push: 2026-11-22
@@ -108,35 +108,35 @@
 - Summary: Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
 - Why it matters: AI agent 구조, tool orchestration, LLM 통합 패턴을 관찰하기 좋습니다.
 
-### 9. [stablyai/orca](https://github.com/stablyai/orca)
+### 9. [tt-a1i/archify](https://github.com/tt-a1i/archify)
 
-- Score: 7132.1
-- Stars: 145,900 (565.5/day since creation)
-- Forks: 9,356
-- Language: TypeScript
-- Created: 2026-03-17
-- Last push: 2026-11-30
-- Signal: `automation`
-- Topics: agent-ide, ai-agents, automation, bot, claude-code, codex
-- Summary: Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
+- Score: 7129.2
+- Stars: 104,717 (443.7/day since creation)
+- Forks: 7,179
+- Language: JavaScript
+- Created: 2026-04-15
+- Last push: 2026-12-07
+- Signal: `devtools`
+- Topics: agent-skills, ai-agents, architecture-diagram, claude-code, claude-skills, code-analysis
+- Summary: Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
 - Why it matters: AI agent 구조, tool orchestration, LLM 통합 패턴을 관찰하기 좋습니다.
 
-### 10. [storytold/photocraft](https://github.com/storytold/photocraft)
+### 10. [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
 
-- Score: 7130.6
-- Stars: 82,216 (1370.3/day since creation)
-- Forks: 14,432
-- Language: Rust
-- Created: 2026-09-30
-- Last push: 2026-11-30
-- Signal: `new-high-signal`
-- Topics: art, image-editing, image-editing-software, image-editor, images, photo-editing
-- Summary: PhotoCraft: An open-source photo editor written from scratch in pure Rust
-- Why it matters: 최근 성장 속도와 활동성이 높아 구현 방식과 제품 포지셔닝을 확인할 가치가 있습니다.
+- Score: 7129.0
+- Stars: 81,588 (257.4/day since creation)
+- Forks: 7,588
+- Language: Python
+- Created: 2026-01-23
+- Last push: 2026-12-07
+- Signal: `automation`
+- Topics: agent-skills, artificial-intelligence, automation, bot, command-line, data-science
+- Summary: The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
+- Why it matters: AI agent 구조, tool orchestration, LLM 통합 패턴을 관찰하기 좋습니다.
 
 ## Deep Dive Pick
 
-[obra/superpowers](https://github.com/obra/superpowers)
+[Niko1221/Strata](https://github.com/Niko1221/Strata)
 
 30-60분 과제:
 
@@ -148,5 +148,5 @@
 
 ## Codex Automation Idea
 
-README를 입력하면 agent loop, tools, memory, eval 구조를 자동 추출하는 repo reader를 만들어보세요.
+관심 repo의 README, examples, issues를 요약해 1시간 학습 과제로 바꾸는 Codex workflow를 만들어보세요.
 
